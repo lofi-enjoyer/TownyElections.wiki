@@ -1,3 +1,5 @@
+### Concepts
+
 TownyElections has some concepts you should get familiar with.
 
 #### Party
