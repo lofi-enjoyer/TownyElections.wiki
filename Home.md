@@ -1,6 +1,6 @@
 ## How do I start?
 
-It depends on the kind of user you are:
+You can access the contents of the wiki using the sidebar, but depending on the kind of user you are it is recommendable to read one of these guides:
 
 - [Guide for players](https://github.com/aurgiyalgo/TownyElections/wiki/player-guide). Contains information about the basic concepts and how to use the commands.
 
