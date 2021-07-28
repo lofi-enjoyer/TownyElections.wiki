@@ -1,4 +1,4 @@
-## Permissions
+## Permissions ⚖
 
 You can give permission for both town and nation commands replacing the `town` or `nation` at the end of a node with **`*`**.
 
