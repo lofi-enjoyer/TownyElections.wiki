@@ -5,5 +5,6 @@
 
 # About the plugin
 
+* [F.A.Q.](https://github.com/aurgiyalgo/TownyElections/wiki/F.A.Q.)
 * [Commands](https://github.com/aurgiyalgo/TownyElections/wiki/Commands)
 * [Permissions](https://github.com/aurgiyalgo/TownyElections/wiki/Permissions)
