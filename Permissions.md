@@ -24,7 +24,7 @@ To use the command you need the **townyelections.party** node.
 | /elections leave [town/nation]  | townyelections.elections.leave.[town/nation]  |
 | /elections add [town/nation]  | townyelections.elections.add.[town/nation]  |
 | /elections accept [town/nation]  | townyelections.elections.accept.[town/nation]  |
-| /elections invite [town/nation]  | townyelections.elections.invites.[town/nation]  |
+| /elections invites [town/nation]  | townyelections.elections.invites.[town/nation]  |
 | /elections setleader [town/nation]  | townyelections.elections.setleader.[town/nation]  |
 | /elections promote [town/nation]  | townyelections.elections.promote.[town/nation]  |
 | /elections demote [town/nation]  | townyelections.elections.demote.[town/nation]  |
