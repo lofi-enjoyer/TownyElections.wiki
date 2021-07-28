@@ -1,5 +1,3 @@
-## Commands ⌨
-
 ### /elections
 
 - **/elections** - Displays a help message about the command itself
