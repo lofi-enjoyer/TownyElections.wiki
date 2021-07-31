@@ -13,3 +13,11 @@ It has been a [premium resource](https://www.spigotmc.org/resources/towny-electi
 ### Can I contribute?
 
 Of course! You can find a brief explanation on the [README](https://github.com/aurgiyalgo/TownyElections/blob/master/README.md) file.
+
+### The console is spamming a "Error: Key whatever not found" message.
+
+That is probably because a new version of the plugin uses a message not present in the language file. Just reload the plugin using /telect reload and go to the language.yml file to fill the empty messages. When you're done just do /telect reload again and the plugin will run fine.
+
+### Are elections in a democratic nation regular from time to time?
+
+At the moment, elections only happen when a leader creates them, but different government types are being worked on so this can be automatic.
